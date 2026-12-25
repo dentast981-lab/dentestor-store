@@ -223,6 +223,7 @@ section{position:relative}
 .note b{color:var(--ink)}
 .cards{display:grid;gap:16px;grid-template-columns:1fr}
 @media(min-width:760px){.cards{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:760px){.cards-4{grid-template-columns:repeat(2,1fr)}}
 .card{
   position:relative;display:flex;flex-direction:column;padding:24px 20px;border-radius:var(--r-lg);
   background:var(--card);border:1px solid var(--line-2);transition:transform .3s,border-color .3s,box-shadow .3s
@@ -463,25 +464,25 @@ footer.site{margin-top:40px;padding:44px 0 30px;border-top:1px solid rgba(255,25
         <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18l-1.5 9H4.5L3 6z"/><path d="M9 20h6"/><path d="M12 15v5"/></svg></div>
         <h3>المتاجر الإلكترونية</h3>
         <p>متجر باسم محلك أو براندك: عرض الأقسام والمنتجات، سلة مشتريات، حساب لكل عميل، ربط محافظات ومراكز مصر، ولوحة تحكم سرية تستقبل الطلبات.</p>
-        <span class="from">تبدأ من 5,500 ج.م</span>
+        <span class="from" data-from="store"></span>
       </article>
       <article class="svc reveal">
         <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></div>
         <h3>المنصات التعليمية</h3>
         <p>منصة باسم المدرس: محاضرات ومذكرات، فيديوهات محمية بعلامة مائية، امتحانات إلكترونية بتصحيح تلقائي، وتقارير درجات لولي الأمر.</p>
-        <span class="from">تبدأ من 3,500 ج.م / سنة</span>
+        <span class="from" data-from="edu-platform"></span>
       </article>
       <article class="svc reveal">
         <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v8a3 3 0 0 0 6 0V3"/><path d="M7 11v10"/><path d="M17 3c-1.5 2-2 4-2 6s.5 3 2 3v9"/></svg></div>
         <h3>مواقع المطاعم والكافيهات</h3>
         <p>منيو تفاعلي بالصور والأسعار وباركود للترابيزات، أو باقة طلبات أونلاين توصل لك على طول، بلوحة تحكم تعدّل الأسعار في أي وقت.</p>
-        <span class="from">تبدأ من 2,800 ج.م</span>
+        <span class="from" data-from="menu"></span>
       </article>
       <article class="svc reveal">
         <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/><path d="M7 9h4M7 13h7"/></svg></div>
-        <h3>أنظمة إدارة وتطبيقات</h3>
-        <p>نظام إدارة شامل، كاشير، وباقة العيادات والمراكز الطبية، ومواقع الشركات والتطبيقات. بنحدد الشغل معاك على مقاسه وبعرض سعر مخصص.</p>
-        <span class="from">عرض سعر مخصص</span>
+        <h3>نظام الدكاترة</h3>
+        <p>نظام للعيادة والمركز الطبي: حجز مواعيد أونلاين، ملف لكل مريض وتاريخ الزيارات، ولوحة تحكم وتقارير للعيادة.</p>
+        <span class="from" data-from="doctors"></span>
       </article>
     </div>
   </div>
@@ -492,43 +493,14 @@ footer.site{margin-top:40px;padding:44px 0 30px;border-top:1px solid rgba(255,25
     <div class="sec-head reveal">
       <span class="eyebrow"><span class="dot"></span> الباقات والأسعار</span>
       <h2>اختار الباقة اللي <span class="gold">على مقاس شغلك</span></h2>
-      <p>الأسعار بالجنيه المصري. السعر المشطوب هو السعر الأساسي، واللي جنبه أقل سعر بعد الخصم.</p>
+      <p>الأسعار بالجنيه المصري، وكل خدمة بسعرها النهائي.</p>
     </div>
 
-    <div class="tabs" role="tablist" aria-label="أنواع الباقات">
-      <button class="tab" type="button" role="tab" aria-selected="true" data-tab="stores">المتاجر الإلكترونية</button>
-      <button class="tab" type="button" role="tab" aria-selected="false" data-tab="edu">المنصات التعليمية</button>
-      <button class="tab" type="button" role="tab" aria-selected="false" data-tab="food">المطاعم والكافيهات</button>
-      <button class="tab" type="button" role="tab" aria-selected="false" data-tab="more">خدمات تانية</button>
-    </div>
+    <div class="cards cards-4" data-cards="all"></div>
 
-    <div class="panel active" data-panel="stores">
-      <div class="note"><b>جميع الباقات تشمل:</b> تصميم فاخر، عرض الأقسام والمنتجات، سلة مشتريات، نظام تسجيل دخول وحسابات للعملاء، ربط محافظات ومراكز مصر، ولوحة تحكم سرية لإضافة المنتجات واستقبال الطلبات.</div>
-      <div class="cards" data-cards="stores"></div>
-    </div>
-
-    <div class="panel" data-panel="edu">
-      <div class="note"><b>جميع الباقات تشمل:</b> منصة باسم المدرس، عرض المحاضرات والمذكرات، تسجيل دخول للطلاب، امتحانات إلكترونية، ولوحة تحكم للمدرس.</div>
-      <div class="cards" data-cards="edu"></div>
-      <div class="addon">
-        <div>
-          <b>خدمة مونتاج المحاضرات (إضافي)</b>
-          <p>تصوير ومونتاج المحاضرات — من 250 إلى 400 ج.م للمحاضرة.</p>
-        </div>
-        <div class="price"><span class="now" style="font-size:24px">250–400</span><span class="cur">ج.م / محاضرة</span></div>
-      </div>
-    </div>
-
-    <div class="panel" data-panel="food">
-      <div class="cards" data-cards="food"></div>
-    </div>
-
-    <div class="panel" data-panel="more">
-      <div class="note"><b>خدمات تانية:</b> نظام إدارة شامل (ERP)، كاشير، باقة العيادات والمراكز الطبية، ومواقع الشركات والتطبيقات. بنحدد الشغل معاك على مقاسه وبعرض سعر مخصص.</div>
-      <div class="cards" data-cards="more"></div>
-    </div>
+    <div class="note" style="margin-top:20px"><b>الأسعار بالجنيه المصري.</b> المقدم قبل البدء والباقي عند الاستلام، والتسليم من ٣ لـ ٥ أيام عمل.</div>
   </div>
-</section>
+  </section>
 
 <!-- ================= HOW ================= -->
 <section class="sec" id="how">
@@ -640,10 +612,10 @@ footer.site{margin-top:40px;padding:44px 0 30px;border-top:1px solid rgba(255,25
       </div>
       <div class="f-col">
         <h4>الخدمات</h4>
-        <a href="#packages" data-open-tab="stores">المتاجر الإلكترونية</a>
-        <a href="#packages" data-open-tab="edu">المنصات التعليمية</a>
-        <a href="#packages" data-open-tab="food">المطاعم والكافيهات</a>
-        <a href="#order">أنظمة إدارة — عرض سعر</a>
+        <a href="#packages">المنصة التعليمية</a>
+        <a href="#packages">المتجر الإلكتروني</a>
+        <a href="#packages">المنيو الإلكتروني</a>
+        <a href="#packages">نظام الدكاترة</a>
       </div>
       <div class="f-col">
         <h4>تواصل</h4>
@@ -716,38 +688,24 @@ const CONFIG = {
   pin: '2027'
 };
 
-/* الأسعار: المتاجر والمطاعم من قائمة الأسعار المعتمدة (١٧ ديسمبر ٢٠٢٦).
-   الباقات التعليمية من بوستر الشركة الأحدث (٣,٥٠٠ / ٦,٠٠٠ / ٩,٠٠٠ جنيه في السنة). */
+/* الأسعار النهائية اللي أكّدها صاحب الشركة بنفسه (٢٦ ديسمبر ٢٠٢٦) — أربع خدمات بس.
+   مفيش أسعار قديمة ولا باقات تانية. عدّل السعر من لوحة التحكم أو من هنا. */
 const PACKAGES = [
-  { id:'store-basic', group:'stores', name:'باقة البداية', latin:'Store Basic', price:5500, old:6500, unit:'',
-    protection:'نظام حماية أساسي (تشفير كلمات المرور وحماية بيانات تسجيل الدخول).',
-    features:['تشمل كافة أساسيات المتجر ولوحة التحكم والدومين والاستضافة لأول سنة.'] },
-  { id:'store-pro', group:'stores', name:'الباقة الاحترافية', latin:'Store Pro', price:7500, old:8500, unit:'', badge:'الأكثر طلباً',
-    protection:'نظام حماية متوسط (حماية ضد محاولات الاختراق المتكررة، تأمين لوحة التحكم، وحماية قاعدة البيانات).',
-    features:['حساب مصاريف الشحن تلقائياً حسب المحافظة.','نظام كوبونات الخصم والعروض.','ربط مباشر بواتساب.'] },
-  { id:'store-vip', group:'stores', name:'باقة VIP المتكاملة', latin:'Store VIP', price:9500, old:11000, unit:'',
-    protection:'نظام حماية عالي ومشدد (شهادة أمان متقدمة SSL، جدار حماية ضد الهجمات، نسخ احتياطي تلقائي للبيانات، وتأمين المعاملات المالية).',
-    features:['ربط الدفع الإلكتروني (فودافون كاش / فيزا / إنستاباي).','إدارة المخزون والتقارير المالية.','ربط إعلانات فيسبوك وتيك توك.'] },
+  { id:'edu-platform', group:'all', name:'المنصة التعليمية', latin:'Edu Platform', price:7000, old:null, unit:'/ سنة',
+    protection:'فيديوهات محمية ضد التسريب.',
+    features:['منصة باسمك، رفع المحاضرات والمذكرات.','امتحانات إلكترونية بتصحيح تلقائي.','أكواد شحن للطلاب وتقارير درجات.'] },
 
-  { id:'edu-basic', group:'edu', name:'الباقة الأساسية', latin:'Edu Basic', price:3500, old:null, unit:'/ سنة',
-    protection:'نظام حماية أساسي (حساب خاص لكل طالب وكلمة مرور مشفرة).',
-    features:['رفع الفيديوهات والمذكرات.','امتحانات إلكترونية بتصحيح تلقائي.','تفعيل الطلاب يدوياً.'] },
-  { id:'edu-pro', group:'edu', name:'الباقة المتكاملة', latin:'Edu Pro', price:6000, old:null, unit:'/ سنة', badge:'الأكثر طلباً',
-    protection:'نظام حماية متوسط (منع مشاركة الحساب بين أكثر من طالب في نفس الوقت + منع تحميل الفيديوهات المباشر).',
-    features:['نظام أكواد الشحن للمحافظات.','تقارير درجات الطلاب لولي الأمر.'] },
-  { id:'edu-vip', group:'edu', name:'باقة السناتر', latin:'Edu VIP', price:9000, old:null, unit:'/ سنة', badge:'الإنتاج الذهبي',
-    protection:'نظام حماية عالي ومشدد (ربط الحساب بجهاز واحد فقط للمنع النهائي للتسريب، علامة مائية متحركة برقم الطالب على الفيديو، وحماية كاملة للسيرفر).',
-    features:['دعم أكثر من مدرس ومادة.','ربط الدفع الإلكتروني التلقائي.','نظام متابعة الحضور والغياب.'] },
+  { id:'store', group:'all', name:'المتجر الإلكتروني', latin:'Online Store', price:8000, old:null, unit:'',
+    protection:'لوحة تحكم وبيانات عملاء مؤمّنة.',
+    features:['سلة مشتريات وحسابات للعملاء.','شحن حسب المحافظة وكوبونات خصم.','ربط واتساب ولوحة تحكم للمنتجات والطلبات.'] },
 
-  { id:'food-qr', group:'food', name:'باقة المنيو الإلكتروني', latin:'QR Menu', price:2800, old:3500, unit:'',
-    protection:'نظام حماية أساسي.',
-    features:['منيو تفاعلي بالصور والأسعار.','باركود للترابيزات.','لوحة تحكم لتعديل الأسعار في أي وقت.'] },
-  { id:'food-pro', group:'food', name:'باقة الطلبات الأونلاين', latin:'Pro Restaurant', price:null, old:7000, unit:'', quote:true,
-    protection:'',
-    features:['تفاصيل الباقة كاملة بتوصلك مع عرض السعر.'] },
+  { id:'menu', group:'all', name:'المنيو الإلكتروني', latin:'QR Menu', price:2500, old:null, unit:'',
+    protection:'لوحة تحكم مؤمّنة.',
+    features:['منيو تفاعلي بالصور والأسعار.','باركود للترابيزات.','تعديل الأسعار في أي وقت من لوحة التحكم.'] },
 
-  { id:'custom', group:'more', name:'عرض سعر مخصص', latin:'Custom', price:null, quote:true,
-    protection:'', features:['نظام إدارة شامل (ERP)، كاشير، عيادة أو مركز طبي، شركة أو تطبيق — اكتب اللي محتاجه وهنحدد السعر معاك.'] }
+  { id:'doctors', group:'all', name:'نظام الدكاترة', latin:'Doctors System', price:8000, old:null, unit:'',
+    protection:'بيانات المرضى مؤمّنة.',
+    features:['حجز المواعيد أونلاين.','ملف لكل مريض وتاريخ الزيارات.','لوحة تحكم وتقارير للعيادة.'] }
 ];
 
 /* ================== الحالة ================== */
@@ -804,13 +762,20 @@ function cardHTML(p){
   </article>`;
 }
 function renderPackages(){
-  ['stores','edu','food','more'].forEach(g => {
+  ['all'].forEach(g => {
     const host = el(`[data-cards="${g}"]`);
     if (!host) return;
     host.innerHTML = PACKAGES.filter(p => p.group === g).map(cardHTML).join('');
   });
+  els('[data-from]').forEach(n => {
+    const p = PACKAGES.find(x => x.id === n.dataset.from);
+    if (!p) return;
+    const pr = pkgPrice(p);
+    if (pr.price === null || pr.price === undefined) { n.textContent = 'عرض سعر'; return; }
+    n.textContent = 'تبدأ من ' + money(pr.price) + ' ج.م' + (p.unit ? ' ' + p.unit : '');
+  });
   const sel = el('#f-package');
-  const groups = { stores:'المتاجر الإلكترونية', edu:'المنصات التعليمية', food:'المطاعم والكافيهات', more:'خدمات تانية' };
+  const groups = { all:'الخدمات' };
   sel.innerHTML = Object.keys(groups).map(g =>
     `<optgroup label="${groups[g]}">` + PACKAGES.filter(p => p.group === g).map(p => {
       const pr = pkgPrice(p);
@@ -994,7 +959,7 @@ applyConfig();
 renderPackages();
 renderOrders();
 el('#year').textContent = new Date().getFullYear();
-if (location.hash && ['stores','edu','food','more'].indexOf(location.hash.slice(1)) > -1) openTab(location.hash.slice(1));
+
 </script>
 </body>
 </html>
