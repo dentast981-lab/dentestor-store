@@ -370,6 +370,53 @@ footer.site{margin-top:40px;padding:44px 0 30px;border-top:1px solid rgba(255,25
   .reveal{opacity:1;transform:none}
   .device,.wa-float::after,.intro-mark .ring{animation:none}
 }
+
+/* ==================== v2 — هوية كحلي/دهبي + لون لكل خدمة ==================== */
+:root{--c-store:#38d39f;--c-edu:#5b8cff;--c-menu:#ff8a4c;--c-doc:#35c8e8}
+body::before{background:
+  radial-gradient(980px 560px at 90% -12%,rgba(56,211,159,.15),transparent 62%),
+  radial-gradient(820px 500px at 6% 0%,rgba(91,140,255,.20),transparent 60%),
+  radial-gradient(760px 460px at 100% 46%,rgba(255,138,76,.11),transparent 64%),
+  radial-gradient(860px 540px at 0% 80%,rgba(53,200,232,.11),transparent 64%),
+  radial-gradient(900px 700px at 50% 108%,rgba(246,199,97,.07),transparent 65%),
+  linear-gradient(180deg,var(--navy-900) 0%,var(--navy-850) 45%,var(--navy-900) 100%)}
+header.site::after{content:"";position:absolute;inset-inline:0;bottom:-1px;height:2px;
+  background:linear-gradient(90deg,var(--c-store),var(--c-edu) 34%,var(--c-menu) 67%,var(--c-doc));opacity:.9}
+.chips .chip:nth-child(1) svg{color:var(--c-store)}
+.chips .chip:nth-child(2) svg{color:var(--c-edu)}
+.chips .chip:nth-child(3) svg{color:var(--c-menu)}
+.svc{overflow:hidden;border-color:var(--accent-soft,rgba(255,255,255,.08));background:linear-gradient(170deg,var(--accent-soft,rgba(255,255,255,.04)),rgba(255,255,255,.03) 64%)}
+.svc::before{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:3px;
+  background:var(--accent,var(--gold));box-shadow:0 0 26px -2px var(--accent,var(--gold))}
+.svc::after{background:radial-gradient(300px 150px at 80% 0%,var(--accent-soft,rgba(246,199,97,.13)),transparent 70%)}
+.svc .svc-ico{background:var(--accent-soft,rgba(246,199,97,.14));border-color:transparent;color:var(--accent,var(--gold))}
+.svc .from{color:var(--accent,var(--gold))}
+.svc:hover{border-color:var(--accent-soft,rgba(246,199,97,.2))}
+.card{overflow:hidden;border-color:var(--accent-soft,rgba(255,255,255,.09));background:linear-gradient(170deg,var(--accent-soft,rgba(255,255,255,.05)),rgba(255,255,255,.028) 58%)}
+.card::after{content:"";position:absolute;inset-inline:0;top:0;height:3px;
+  background:linear-gradient(90deg,var(--accent,var(--gold)),transparent 94%)}
+.card .latin{color:var(--accent,var(--gold))}
+.card .price .now{color:var(--accent,var(--gold))}
+.card .feat-list svg,.card .feat-list .lbl{color:var(--accent,var(--gold))}
+.card .btn{background:var(--accent,var(--gold));color:#04101f;box-shadow:0 14px 30px -18px var(--accent,var(--gold));border:none;font-weight:800}
+.card .btn:hover{filter:brightness(1.07);transform:translateY(-1px)}
+.step:nth-child(1){--sc:var(--c-store)}
+.step:nth-child(2){--sc:var(--c-edu)}
+.step:nth-child(3){--sc:var(--c-menu)}
+.step:nth-child(4){--sc:var(--c-doc)}
+.step{border-top:3px solid var(--sc,var(--gold))}
+.step .n{background:var(--sc,var(--gold));color:#04101f;box-shadow:0 10px 24px -14px var(--sc,var(--gold))}
+.svc-pills{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.svc-pills span{font-size:12px;font-weight:700;padding:7px 13px;border-radius:999px;color:var(--accent);background:var(--accent-soft);border:1px solid var(--accent-soft)}
+.statbar{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin-top:8px}
+@media(min-width:820px){.statbar{grid-template-columns:repeat(4,1fr);margin-top:18px}}
+.statbar>div{position:relative;padding:14px 16px;border-radius:var(--r-md);background:var(--accent-soft);border:1px solid var(--accent-soft);overflow:hidden}
+.statbar>div::before{content:"";position:absolute;inset-block:0;inset-inline-start:0;width:3px;background:var(--accent)}
+.statbar b{display:block;font-size:19px;font-weight:800;color:var(--accent);line-height:1.25}
+.statbar span{font-size:12px;color:#c6d2e6;line-height:1.5}
+#packages{background:radial-gradient(780px 430px at 50% 0%,rgba(91,140,255,.10),transparent 70%)}
+#services{background:radial-gradient(700px 420px at 50% 0%,rgba(56,211,159,.07),transparent 72%)}
+.rule4{height:3px;border-radius:3px;background:linear-gradient(90deg,var(--c-store),var(--c-edu) 34%,var(--c-menu) 67%,var(--c-doc));opacity:.55;margin:0 auto;max-width:220px}
 </style>
 <!-- ================= INTRO ================= -->
 <div id="intro" role="presentation">
@@ -424,6 +471,12 @@ footer.site{margin-top:40px;padding:44px 0 30px;border-top:1px solid rgba(255,25
         <a class="btn btn-gold" href="#packages">شوف الباقات والأسعار</a>
         <a class="btn btn-ghost" href="#order">اطلب دلوقتي</a>
       </div>
+      <div class="svc-pills">
+        <span style="--accent:#5b8cff;--accent-soft:rgba(91,140,255,.18)">المنصة التعليمية</span>
+        <span style="--accent:#38d39f;--accent-soft:rgba(56,211,159,.16)">المتجر الإلكتروني</span>
+        <span style="--accent:#ff8a4c;--accent-soft:rgba(255,138,76,.20)">المنيو الإلكتروني</span>
+        <span style="--accent:#35c8e8;--accent-soft:rgba(53,200,232,.18)">نظام الدكاترة</span>
+      </div>
       <div class="chips">
         <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> دعم فني ومتابعة مستمرة</span>
         <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7l7-4z"/></svg> حماية كاملة للمحتوى</span>
@@ -451,7 +504,15 @@ footer.site{margin-top:40px;padding:44px 0 30px;border-top:1px solid rgba(255,25
   </div>
 </section>
 
-<!-- ================= SERVICES ================= -->
+<div class="wrap"><div class="statbar reveal">
+      <div style="--accent:#38d39f;--accent-soft:rgba(56,211,159,.16)"><b>3–5</b><span>أيام عمل للتسليم</span></div>
+      <div style="--accent:#5b8cff;--accent-soft:rgba(91,140,255,.18)"><b>سنة</b><span>دومين واستضافة مجانًا</span></div>
+      <div style="--accent:#ff8a4c;--accent-soft:rgba(255,138,76,.20)"><b>تدريب</b><span>على لوحة التحكم</span></div>
+      <div style="--accent:#35c8e8;--accent-soft:rgba(53,200,232,.18)"><b>المقدم</b><span>قبل البدء والباقي عند الاستلام</span></div>
+    </div></div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
 <section class="sec" id="services">
   <div class="wrap">
     <div class="sec-head reveal">
@@ -460,25 +521,25 @@ footer.site{margin-top:40px;padding:44px 0 30px;border-top:1px solid rgba(255,25
       <p>اختار نوع شغلك، وهتلاقي تحته الباقات والأسعار جاهزة.</p>
     </div>
     <div class="svc-grid">
-      <article class="svc reveal">
+      <article class="svc reveal" data-svc="store" style="--accent:#38d39f;--accent-soft:rgba(56,211,159,.16)">
         <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18l-1.5 9H4.5L3 6z"/><path d="M9 20h6"/><path d="M12 15v5"/></svg></div>
         <h3>المتاجر الإلكترونية</h3>
         <p>متجر باسم محلك أو براندك: عرض الأقسام والمنتجات، سلة مشتريات، حساب لكل عميل، ربط محافظات ومراكز مصر، ولوحة تحكم سرية تستقبل الطلبات.</p>
         <span class="from" data-from="store"></span>
       </article>
-      <article class="svc reveal">
+      <article class="svc reveal" data-svc="edu-platform" style="--accent:#5b8cff;--accent-soft:rgba(91,140,255,.18)">
         <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></div>
         <h3>المنصات التعليمية</h3>
         <p>منصة باسم المدرس: محاضرات ومذكرات، فيديوهات محمية بعلامة مائية، امتحانات إلكترونية بتصحيح تلقائي، وتقارير درجات لولي الأمر.</p>
         <span class="from" data-from="edu-platform"></span>
       </article>
-      <article class="svc reveal">
+      <article class="svc reveal" data-svc="menu" style="--accent:#ff8a4c;--accent-soft:rgba(255,138,76,.20)">
         <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v8a3 3 0 0 0 6 0V3"/><path d="M7 11v10"/><path d="M17 3c-1.5 2-2 4-2 6s.5 3 2 3v9"/></svg></div>
-        <h3>مواقع المطاعم والكافيهات</h3>
-        <p>منيو تفاعلي بالصور والأسعار وباركود للترابيزات، أو باقة طلبات أونلاين توصل لك على طول، بلوحة تحكم تعدّل الأسعار في أي وقت.</p>
+        <h3>المنيو الإلكتروني</h3>
+        <p>منيو تفاعلي بالصور والأسعار وباركود للترابيزات، بلوحة تحكم تعدّل الأسعار في أي وقت من موبايلك.</p>
         <span class="from" data-from="menu"></span>
       </article>
-      <article class="svc reveal">
+      <article class="svc reveal" data-svc="doctors" style="--accent:#35c8e8;--accent-soft:rgba(53,200,232,.18)">
         <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/><path d="M7 9h4M7 13h7"/></svg></div>
         <h3>نظام الدكاترة</h3>
         <p>نظام للعيادة والمركز الطبي: حجز مواعيد أونلاين، ملف لكل مريض وتاريخ الزيارات، ولوحة تحكم وتقارير للعيادة.</p>
@@ -691,19 +752,19 @@ const CONFIG = {
 /* الأسعار النهائية اللي أكّدها صاحب الشركة بنفسه (٢٦ ديسمبر ٢٠٢٦) — أربع خدمات بس.
    مفيش أسعار قديمة ولا باقات تانية. عدّل السعر من لوحة التحكم أو من هنا. */
 const PACKAGES = [
-  { id:'edu-platform', group:'all', name:'المنصة التعليمية', latin:'Edu Platform', price:7000, old:null, unit:'/ سنة',
+  { id:'edu-platform', group:'all', color:'#5b8cff', name:'المنصة التعليمية', latin:'Edu Platform', price:7000, old:null, unit:'/ سنة',
     protection:'فيديوهات محمية ضد التسريب.',
     features:['منصة باسمك، رفع المحاضرات والمذكرات.','امتحانات إلكترونية بتصحيح تلقائي.','أكواد شحن للطلاب وتقارير درجات.'] },
 
-  { id:'store', group:'all', name:'المتجر الإلكتروني', latin:'Online Store', price:8000, old:null, unit:'',
+  { id:'store', group:'all', color:'#38d39f', name:'المتجر الإلكتروني', latin:'Online Store', price:8000, old:null, unit:'',
     protection:'لوحة تحكم وبيانات عملاء مؤمّنة.',
     features:['سلة مشتريات وحسابات للعملاء.','شحن حسب المحافظة وكوبونات خصم.','ربط واتساب ولوحة تحكم للمنتجات والطلبات.'] },
 
-  { id:'menu', group:'all', name:'المنيو الإلكتروني', latin:'QR Menu', price:2500, old:null, unit:'',
+  { id:'menu', group:'all', color:'#ff8a4c', name:'المنيو الإلكتروني', latin:'QR Menu', price:2500, old:null, unit:'',
     protection:'لوحة تحكم مؤمّنة.',
     features:['منيو تفاعلي بالصور والأسعار.','باركود للترابيزات.','تعديل الأسعار في أي وقت من لوحة التحكم.'] },
 
-  { id:'doctors', group:'all', name:'نظام الدكاترة', latin:'Doctors System', price:8000, old:null, unit:'',
+  { id:'doctors', group:'all', color:'#35c8e8', name:'نظام الدكاترة', latin:'Doctors System', price:8000, old:null, unit:'',
     protection:'بيانات المرضى مؤمّنة.',
     features:['حجز المواعيد أونلاين.','ملف لكل مريض وتاريخ الزيارات.','لوحة تحكم وتقارير للعيادة.'] }
 ];
@@ -717,6 +778,7 @@ let cfg = Object.assign({}, CONFIG, LS.get('dt_cfg', {}));
 let prices = LS.get('dt_prices', {});
 let orders = LS.get('dt_orders', []);
 const money = n => n.toLocaleString('en-US');
+const tint = (h, a) => 'rgba(' + parseInt(h.slice(1,3),16) + ',' + parseInt(h.slice(3,5),16) + ',' + parseInt(h.slice(5,7),16) + ',' + a + ')';
 const el = (s, r) => (r || document).querySelector(s);
 const els = (s, r) => Array.from((r || document).querySelectorAll(s));
 
@@ -751,7 +813,8 @@ function cardHTML(p){
     const lbl = i === 0 ? (p.protection ? 'إضافي: ' : 'المميزات: ') : '';
     items.push(`<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span>${lbl ? `<span class="lbl">${lbl}</span>` : ''}${f}</span></li>`);
   });
-  return `<article class="card${p.badge ? ' feat' : ''}" data-pkg="${p.id}">
+  const accStyle = p.color ? ` style="--accent:${p.color};--accent-soft:${tint(p.color,.14)}"` : '';
+  return `<article class="card${p.badge ? ' feat' : ''}" data-pkg="${p.id}"${accStyle}>
     ${badge}
     <h3>${p.name}</h3>
     <div class="latin">${p.latin}</div>
