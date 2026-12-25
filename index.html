@@ -418,6 +418,29 @@ header.site::after{content:"";position:absolute;inset-inline:0;bottom:-1px;heigh
 #packages{background:radial-gradient(780px 430px at 50% 0%,rgba(91,140,255,.10),transparent 70%)}
 #services{background:radial-gradient(700px 420px at 50% 0%,rgba(56,211,159,.07),transparent 72%)}
 .rule4{height:3px;border-radius:3px;background:linear-gradient(90deg,var(--c-store),var(--c-edu) 34%,var(--c-menu) 67%,var(--c-doc));opacity:.55;margin:0 auto;max-width:220px}
+
+/* ==================== واتساب: أوضح حاجة في الموقع ==================== */
+.btn-wa{background:linear-gradient(100deg,#25d366,#0f9d58);color:#03230f;font-weight:800;border:none;box-shadow:0 16px 34px -18px rgba(37,211,102,.95)}
+.btn-wa:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.btn-wa svg{width:20px;height:20px}
+.btn-xl{padding:17px 26px;font-size:16.5px;border-radius:16px;gap:10px;display:inline-flex;align-items:center;justify-content:center}
+.hero-cta .btn-wa.btn-xl{padding:20px 32px;font-size:17.5px;min-height:62px;border-radius:18px;letter-spacing:.01em}
+.hero-cta .btn-wa.btn-xl svg{width:23px;height:23px}
+@media(max-width:759px){.hero-cta .btn-wa.btn-xl{min-height:60px;font-size:16.5px;padding:18px 20px}}
+@media(max-width:759px){.hero-cta{display:grid;grid-template-columns:1fr;gap:10px}.hero-cta .btn{width:100%}}
+.hdr-wa{display:inline-flex;align-items:center;gap:7px;background:#25d366;color:#03230f;font-weight:800;border:none;padding:9px 14px;border-radius:12px;font-size:13px;flex:none}
+.hdr-wa svg{width:16px;height:16px}
+@media(max-width:700px){.hdr-wa span{display:none}.hdr-wa{padding:9px 11px;border-radius:11px}}
+.svc-wa{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;font-weight:700;color:#3ee07b;margin-top:10px}
+.svc-wa svg{width:15px;height:15px}
+.svc-wa:hover{color:#25d366;text-decoration:underline}
+.card-wa{display:flex;align-items:center;justify-content:center;gap:7px;width:100%;margin-top:8px;padding:9px;border-radius:11px;background:rgba(37,211,102,.12);border:1px solid rgba(37,211,102,.28);color:#3ee07b;font-size:12.5px;font-weight:700}
+.card-wa svg{width:15px;height:15px}
+.card-wa:hover{background:rgba(37,211,102,.2);color:#25d366}
+.wa-bar{position:fixed;inset-inline:0;bottom:0;z-index:70;display:none;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(180deg,rgba(4,10,26,.15),rgba(4,10,26,.97) 42%);backdrop-filter:blur(10px);border-top:1px solid rgba(37,211,102,.28)}
+.wa-bar a{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:15px;border-radius:15px;background:linear-gradient(100deg,#25d366,#0f9d58);color:#03230f;font-weight:800;font-size:15.5px;box-shadow:0 12px 30px -12px rgba(37,211,102,.9)}
+.wa-bar a svg{width:21px;height:21px}
+@media(max-width:759px){.wa-bar{display:block}.wa-float{display:none}body{padding-bottom:80px}}
 </style>
 <!-- ================= INTRO ================= -->
 <div id="intro" role="presentation">
@@ -445,6 +468,7 @@ header.site::after{content:"";position:absolute;inset-inline:0;bottom:-1px;heigh
         <a href="#faq">أسئلة</a>
         <a href="#order">اطلب</a>
       </nav>
+      <a class="hdr-wa" href="https://wa.me/201096062387" target="_blank" rel="noopener" data-wa-link aria-label="كلمني على واتساب"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.7 4.1 2.3.9 2.8.8 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg><span>واتساب</span></a>
       <a class="btn btn-gold" href="#order">اختار باقتك</a>
       <button class="burger" id="burger" type="button" aria-label="القائمة" aria-expanded="false">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -469,6 +493,7 @@ header.site::after{content:"";position:absolute;inset-inline:0;bottom:-1px;heigh
       <h1>نصمم.. نطور..<br><span class="gold">نحقق نجاحك</span></h1>
       <p class="lead">منصات تعليمية للمدرسين والسناتر، متاجر إلكترونية للمحلات والبراندات، مواقع منيو للمطاعم والكافيهات، وأنظمة إدارة كاملة. بدومين واستضافة أول سنة، ولوحة تحكم تستقبل طلباتك من غير ما تقعد ترد على كل واحد بنفسك.</p>
       <div class="hero-cta">
+        <a class="btn btn-wa btn-xl" href="https://wa.me/201096062387" target="_blank" rel="noopener" data-wa-link><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.7 4.1 2.3.9 2.8.8 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>كلمني على واتساب</a>
         <a class="btn btn-gold" href="#packages">شوف الباقات والأسعار</a>
         <a class="btn btn-ghost" href="#order">اطلب دلوقتي</a>
       </div>
@@ -526,25 +551,25 @@ header.site::after{content:"";position:absolute;inset-inline:0;bottom:-1px;heigh
         <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18l-1.5 9H4.5L3 6z"/><path d="M9 20h6"/><path d="M12 15v5"/></svg></div>
         <h3>المتاجر الإلكترونية</h3>
         <p>متجر باسم محلك أو براندك: عرض الأقسام والمنتجات، سلة مشتريات، حساب لكل عميل، ربط محافظات ومراكز مصر، ولوحة تحكم سرية تستقبل الطلبات.</p>
-        <span class="from" data-from="store"></span>
+        <span class="from" data-from="store"></span><a class="svc-wa" href="https://wa.me/201096062387" target="_blank" rel="noopener" data-wa-link><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.7 4.1 2.3.9 2.8.8 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>اسأل على واتساب</a>
       </article>
       <article class="svc reveal" data-svc="edu-platform" style="--accent:#5b8cff;--accent-soft:rgba(91,140,255,.18)">
         <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></div>
         <h3>المنصات التعليمية</h3>
         <p>منصة باسم المدرس: محاضرات ومذكرات، فيديوهات محمية بعلامة مائية، امتحانات إلكترونية بتصحيح تلقائي، وتقارير درجات لولي الأمر.</p>
-        <span class="from" data-from="edu-platform"></span>
+        <span class="from" data-from="edu-platform"></span><a class="svc-wa" href="https://wa.me/201096062387" target="_blank" rel="noopener" data-wa-link><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.7 4.1 2.3.9 2.8.8 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>اسأل على واتساب</a>
       </article>
       <article class="svc reveal" data-svc="menu" style="--accent:#ff8a4c;--accent-soft:rgba(255,138,76,.26)">
         <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v8a3 3 0 0 0 6 0V3"/><path d="M7 11v10"/><path d="M17 3c-1.5 2-2 4-2 6s.5 3 2 3v9"/></svg></div>
         <h3>المنيو الإلكتروني</h3>
         <p>منيو تفاعلي بالصور والأسعار وباركود للترابيزات، بلوحة تحكم تعدّل الأسعار في أي وقت من موبايلك.</p>
-        <span class="from" data-from="menu"></span>
+        <span class="from" data-from="menu"></span><a class="svc-wa" href="https://wa.me/201096062387" target="_blank" rel="noopener" data-wa-link><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.7 4.1 2.3.9 2.8.8 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>اسأل على واتساب</a>
       </article>
       <article class="svc reveal" data-svc="doctors" style="--accent:#35c8e8;--accent-soft:rgba(53,200,232,.18)">
         <div class="svc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/><path d="M7 9h4M7 13h7"/></svg></div>
         <h3>نظام الدكاترة</h3>
         <p>نظام للعيادة والمركز الطبي: حجز مواعيد أونلاين، ملف لكل مريض وتاريخ الزيارات، ولوحة تحكم وتقارير للعيادة.</p>
-        <span class="from" data-from="doctors"></span>
+        <span class="from" data-from="doctors"></span><a class="svc-wa" href="https://wa.me/201096062387" target="_blank" rel="noopener" data-wa-link><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.7 4.1 2.3.9 2.8.8 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>اسأل على واتساب</a>
       </article>
     </div>
   </div>
@@ -698,6 +723,7 @@ header.site::after{content:"";position:absolute;inset-inline:0;bottom:-1px;heigh
 </a>
 
 <!-- ================= ADMIN ================= -->
+<div class="wa-bar"><a href="https://wa.me/201096062387" target="_blank" rel="noopener" data-wa-link><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.7 4.1 2.3.9 2.8.8 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>كلمني على واتساب</a></div>
 <div class="modal" id="adminModal" role="dialog" aria-modal="true" aria-label="لوحة التحكم">
   <div class="modal-box">
     <h3>لوحة التحكم <button type="button" id="adminClose" aria-label="إغلاق">✕</button></h3>
@@ -747,7 +773,8 @@ const CONFIG = {
   brandEn: 'Dentestor',
   wa: '201096062387',
   phone: '01096062387',
-  pin: '2027'
+  pin: '2027',
+  waMsg: 'السلام عليكم، عايز أعرف أكتر عن خدمات دنتستور'
 };
 
 /* الأسعار النهائية اللي أكّدها صاحب الشركة بنفسه (٢٦ ديسمبر ٢٠٢٦) — أربع خدمات بس.
@@ -787,7 +814,8 @@ const els = (s, r) => Array.from((r || document).querySelectorAll(s));
 function applyConfig(){
   els('[data-brand="ar"]').forEach(n => n.textContent = cfg.brandAr);
   els('[data-brand="en"]').forEach(n => n.textContent = cfg.brandEn);
-  els('[data-wa-link]').forEach(a => a.href = 'https://wa.me/' + cfg.wa);
+  const waHref = 'https://wa.me/' + cfg.wa + '?text=' + encodeURIComponent(cfg.waMsg || '');
+  els('[data-wa-link]').forEach(a => { a.href = waHref; a.target = '_blank'; a.rel = 'noopener'; });
   document.title = cfg.brandAr + ' — تصميم وتطوير المواقع والأنظمة الذكية';
 }
 
@@ -823,6 +851,7 @@ function cardHTML(p){
     <div class="price-note">${priceNote}</div>
     <ul class="feat-list">${items.join('')}</ul>
     <button class="btn ${p.badge ? 'btn-gold' : 'btn-ghost'}" type="button" data-pick="${p.id}">${p.quote ? 'اطلب عرض سعر' : 'اختار الباقة'}</button>
+    <a class="card-wa" href="https://wa.me/${cfg.wa}" target="_blank" rel="noopener" data-wa-link>${'<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.8-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.7-1.7-.9-2.3-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 1.9 3 4.7 4.1 2.3.9 2.8.8 3.3.7.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>'}اسأل على واتساب</a>
   </article>`;
 }
 function renderPackages(){
